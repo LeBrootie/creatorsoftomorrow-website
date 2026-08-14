@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device=width, initial-scale=1">
+    <title> Sports Company </title>
+    <style>
+         div{
+            height: 200px;
+            width: 10%;
+        }
+        
+        h1{
+            font-size: 25px;
+        }
+
+        h2{
+            font-size: 20px;
+        }
+        
+        h3{
+          font-size: 15px;
+        }
+        
+         </style>
+
+<body style="background-color: gold;">
+<a href="https://www.google.com">
+<button>"Click Me"</button>
+ </a>   
+
+
+<h1> <center>A & T Sports Company</center> </h1>
+<h2> <center> Welcome To Our Website </center> </h2>
+<h3> <center> A & T Sports Company sells affordable, reliable, and sustainable sports goods. 
+      Our company takes pride in working with communities, schools, and sports organisations 
+      to promote the health and wellbeing of our citizens. </center> </h3>
+
+
+
+    
+
+
+<style type="text/css">
+
+    
+       {
+        background-color: gold;
+        font-family: Arial, sans-serif;
+      }
+      
+
+
+</style>
+    
+</head>
+
+    
+   
+<img class="img_deg" src="cricket.jpg" alt="cricket bat">
+<p>
+   Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium provident atque dolore deserunt incidunt excepturi, molestiae perspiciatis nostrum eius at commodi in tenetur quaerat, aliquam consectetur mollitia rem dolor! Repellat?
+</p>
+<img class="img_deg" src="soccer ball.jpg" alt="soccer ball"
+<p> 
+  Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quod rerum ut quia quam fugit excepturi molestiae, nihil ipsa vero eaque delectus tenetur dicta! Minus in voluptatem, cum deserunt quis officia.
+</p>
+
+<img class="img_deg" src="baseball bat.jpg" alt="baseball bat"
+<p> 
+ Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illo sit aspernatur inventore quaerat consectetur nobis veritatis, nihil doloremque itaque voluptatum obcaecati magnam excepturi delectus? Vel provident itaque iusto a inventore! 
+</p>
+
+</body>
+</html>

@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creators of Tomorrow</title>
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    
+<input type="checkbox" id="menu-toggle">
+<input type="checkbox" id="search-toggle">
+
+<nav class="navbar">
+  <a href="#" class="brand">
+    <img src="icon.png" alt="club logo" class="brand-mark">
+    <span class="brand-text">Creators of Tomorrow</span>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="creatorsoftommorow.html" class="active">Home</a></li>
+    <li><a href="about.html">About Us</a></li>
+    <li><a href="ourteam.html">Our Team</a></li>
+    <li><a href="project.html">Projects</a></li>
+  </ul>
+  
+  <div class="search-wrap">
+    <form class="search-box" id="search-form-desktop">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" class="page-search-input" placeholder="Search..." autocomplete="off">
+      <span class="search-count"></span>
+    </form>
+    <!-- NEW: dropdown that shows matching results as you type -->
+    <div class="search-results" id="search-results"></div>
+  </div>
+
+  <div class="nav-actions">
+    <label for="search-toggle" class="icon-btn search-label" aria-label="Toggle search">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    </label>
+        <a href="getinvolved.html">
+      <button class="cta-btn active">Get Involved</button>
+    </a>
+    <label for="menu-toggle" class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </label>
+  </div>
+</nav>
+
+<div class="mobile-search">
+  <div class="search-box">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    <input type="text" placeholder="Search..." class="mobile-search-input" autocomplete="off">
+  </div>
+  <!-- NEW: dropdown for the mobile search box -->
+  <div class="search-results" id="mobile-search-results"></div>
+</div>
+
+<label for="menu-toggle" class="backdrop"></label>
+
+<div class="mobile-menu">
+  <div class="mobile-menu-inner">
+    <div class="mobile-menu-header">
+      <span class="brand" style="font-size:1.1rem;">
+        <img src="icon.png" alt="Your Company Logo" class="brand-mark" style="width:30px;height:30px;">
+      </span>
+      <label for="menu-toggle" class="close-btn" aria-label="Close menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </label>
+    </div>
+    <a href="creatorsoftommorow.html" class="active">Home
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+    <a href="about.html">About Us
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+    <a href="ourteam.html">Our Team
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+    <a href="project.html">Projects
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+    <a href="getinvolved.html">Get Involved
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg>
+    </a>
+        <a href="getinvolved.html">
+      <button class="cta-btn active">Get Involved</button>
+    </a>
+  </div>
+</div>
+
+<!-- ============ IMAGE CAROUSEL SECTION ============ -->
+<div class="slider">
+    <button class="carousel-btn prev" aria-label="Previous Slide">❮</button>
+    <button class="carousel-btn next" aria-label="Next Slide">❯</button>
+
+    <div class="slide-track">
+        <div class="slide">
+            <img src="creatorsoftomorrow.png" alt="Creators of Tomorrow">
+        </div>
+        <div class="slide">
+            <img src="IMG_1150.JPG" alt="Creators of Tomorrow">
+        </div>
+        <div class="slide">
+            <img src="IMG_7427.jpg" alt="Creators of Tomorrow">
+        </div>
+        <div class="slide">
+            <img src="creatorsoftomorrow.png" alt="Creators of Tomorrow">
+        </div>
+    </div>
+
+    <div class="indicators">
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+    </div>
+</div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+    // ===== Image Carousel =====
+    const track = document.querySelector('.slide-track');
+    const slides = Array.from(document.querySelectorAll('.slide'));
+    const dots = Array.from(document.querySelectorAll('.dot'));
+    const nextBtn = document.querySelector('.carousel-btn.next');
+    const prevBtn = document.querySelector('.carousel-btn.prev');
+
+    const totalRealSlides = dots.length;
+    let currentIndex = 0;
+    let autoSlideTimer = null;
+    let isTransitioning = false;
+
+    if (!track || slides.length === 0) return;
+
+    let slideWidth = slides[0].getBoundingClientRect().width;
+
+    const updateSlider = (index, animated = true) => {
+        if (animated) {
+            track.style.transition = 'transform 0.6s cubic-bezier(0.4, 0, 0.2, 1)';
+        } else {
+            track.style.transition = 'none';
+        }
+
+        track.style.transform = `translateX(-${slideWidth * index}px)`;
+        currentIndex = index;
+
+        let dotIndex = index;
+        if (dotIndex === totalRealSlides) dotIndex = 0;
+
+        dots.forEach(dot => dot.classList.remove('active'));
+        if (dots[dotIndex]) {
+            dots[dotIndex].classList.add('active');
+        }
+    };
+
+    track.addEventListener('transitionend', () => {
+        isTransitioning = false;
+
+        if (currentIndex === totalRealSlides) {
+            updateSlider(0, false);
+        }
+
+        if (currentIndex === -1) {
+            updateSlider(totalRealSlides - 1, false);
+        }
+    });
+
+    const handleNextSlide = () => {
+        if (isTransitioning) return;
+        isTransitioning = true;
+        updateSlider(currentIndex + 1);
+    };
+
+    const handlePrevSlide = () => {
+        if (isTransitioning) return;
+        isTransitioning = true;
+
+        if (currentIndex === 0) {
+            track.style.transition = 'none';
+            track.style.transform = `translateX(-${slideWidth * totalRealSlides}px)`;
+            currentIndex = totalRealSlides;
+
+            setTimeout(() => {
+                updateSlider(totalRealSlides - 1);
+            }, 20);
+        } else {
+            updateSlider(currentIndex - 1);
+        }
+    };
+
+    const startAutoSlide = () => {
+        autoSlideTimer = setInterval(handleNextSlide, 2500);
+    };
+
+    const resetAutoSlide = () => {
+        if (autoSlideTimer) {
+            clearInterval(autoSlideTimer);
+            startAutoSlide();
+        }
+    };
+
+    if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+            handleNextSlide();
+            resetAutoSlide();
+        });
+    }
+
+    if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+            handlePrevSlide();
+            resetAutoSlide();
+        });
+    }
+
+    dots.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+            if (isTransitioning) return;
+            updateSlider(index);
+            resetAutoSlide();
+        });
+    });
+
+    window.addEventListener('resize', () => {
+        slideWidth = slides[0].getBoundingClientRect().width;
+        track.style.transition = 'none';
+        updateSlider(currentIndex, false);
+    });
+
+    startAutoSlide();
+
+    // ===== Animated Counter =====
+    const counters = document.querySelectorAll('.counter');
+
+    const runCounter = (counter) => {
+        const target = +counter.getAttribute('data-target');
+        const prefix = counter.getAttribute('data-prefix') || '';
+        const suffix = counter.getAttribute('data-suffix') || '';
+        const duration = 1500;
+        let startTime = null;
+
+        const step = (timestamp) => {
+            if (!startTime) startTime = timestamp;
+            const elapsed = timestamp - startTime;
+            const progress = Math.min(elapsed / duration, 1);
+            const current = Math.ceil(progress * target);
+
+            counter.innerText = prefix + current + suffix;
+
+            if (progress < 1) {
+                requestAnimationFrame(step);
+            } else {
+                counter.innerText = prefix + target + suffix;
+            }
+        };
+
+        requestAnimationFrame(step);
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                runCounter(entry.target);
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.3, rootMargin: '0px 0px -50px 0px' });
+
+    counters.forEach(counter => {
+        observer.observe(counter);
+        // Fallback: animate immediately if already visible on load
+        const rect = counter.getBoundingClientRect();
+        if (rect.top < window.innerHeight && rect.bottom > 0) {
+            runCounter(counter);
+            observer.unobserve(counter);
+        }
+    });
+});
+</script>
+<br>
+<h1><strong>Shaping the Scientific Leaders of Tomorrow</strong></h1>
+
+<header>
+    <div class="container">
+
+    </div>
+</header>
+
+<section class="counters">
+    <div class="container">
+        <div class="stat">
+            <div class="stat-pill">
+                <div class="counter" data-target="250" data-suffix="+">0</div>
+            </div>
+            <h3>Students Served</h3>
+        </div>
+        <div class="stat">
+            <div class="stat-pill">
+                <div class="counter" data-target="15" data-suffix="+">0</div>
+            </div>
+            <h3>Number of Workshops</h3>
+        </div>
+        <div class="stat">
+            <div class="stat-pill">
+                <div class="counter" data-target="3" data-prefix="">0</div>
+            </div>
+            <h3>Communities Reached</h3>
+        </div>
+    </div>
+</section>
+<section class="mission-section">
+    <div class="mission-block">
+        <h2>Our Mission</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sed, voluptatibus dolor delectus ex, veniam quia nulla nihil amet non quibusdam dolorem enim quaerat molestias vitae, sunt nisi porro. Ab, provident!</p>
+    </div>
+
+    <div class="mission-block">
+        <h4>What We Do</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quasi, voluptatem! Et sint iure nobis sed. Obcaecati quae iste, quam ex, earum dolore aliquam soluta labore sint, accusamus quisquam repudiandae corporis! Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rem rerum veniam beatae ratione minus error, magni officia repellendus exercitationem. Similique impedit necessitatibus voluptate dolor quo qui magnam omnis vero libero!</p>
+    </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+<div class="footer-wave" aria-hidden="true">
+  <svg
+    viewBox="0 0 1440 130"
+    preserveAspectRatio="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <!-- Light lavender wave -->
+    <path
+      d="M0,42 C340,110 1050,-10 1440,42 L1440,130 L0,130 Z"
+      fill="#d8c4f0"
+    />
+
+    <!-- Purple accent wave -->
+    <path
+      d="M0,58 C360,122 1060,5 1440,56 L1440,130 L0,130 Z"
+      fill="#8250c4"
+    />
+
+    <!-- Bottom wave matching the footer -->
+    <path
+      d="M0,74 C380,130 1070,22 1440,70 L1440,130 L0,130 Z"
+      fill="#8250c4"
+    />
+  </svg>
+</div>
+
+  <div class="footer-main">
+    <div class="footer-container">
+
+      <div class="footer-brand">
+        <img src="icon.png" alt="Creators of Tomorrow logo" class="footer-logo">
+      </div>
+
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Our Club</h4>
+          <a href="about.html">About Us</a>
+          <a href="ourteam.html">Our Team</a>
+          <a href="project.html">Projects</a>
+          <a href="getinvolved.html">Get Involved</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="faq.html">FAQ</a>
+          <a href="awardsandhonors.html">Awards & Honors</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="sponsors.html">Sponsors</a>
+        </div>
+
+        <div class="footer-col footer-contact">
+          <h4>Contact Us</h4>
+          <form class="footer-form">
+            <input type="text" placeholder="Name" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Message" rows="1" required></textarea>
+            <button type="submit" class="footer-submit-btn">Send</button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-socials">
+        <a href="#" aria-label="Instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+        <a href="#" aria-label="Facebook">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" aria-label="Email">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+        </a>
+      </div>
+      <p class="footer-copyright">© 2026 Creators of Tomorrow. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- =========================================================
+     SITE SEARCH SCRIPT  (new)
+     A small client-side index of pages/sections so the search
+     box can find things across the whole site. Add one line to
+     siteIndex any time you add a new page, project, or team member.
+========================================================= -->
+<script>
+var siteIndex = [
+  { title: "Home",                          page: "Home",       url: "creatorsoftommorow.html" },
+  { title: "About Us",                      page: "About Us",   url: "about.html" },
+  { title: "Mission",                       page: "About Us",   url: "about.html" },
+  { title: "Vision",                        page: "About Us",   url: "about.html" },
+  { title: "Our Team",                      page: "Our Team",   url: "ourteam.html" },
+  { title: "Leadership",                    page: "Our Team",   url: "ourteam.html#team" },
+  { title: "Development Team",              page: "Our Team",   url: "ourteam.html#team" },
+  { title: "Projects",                      page: "Projects",   url: "project.html" },
+  { title: "Workshops (on-site)",           page: "Projects",   url: "project.html#projects" },
+  { title: "Workshops (online)",            page: "Projects",   url: "project.html#projects" },
+  { title: "Creating for Elderly Project",  page: "Projects",   url: "project.html#projects" },
+  { title: "Get Involved",                  page: "Get Involved", url: "#involved" },
+  { title: "FAQ",                           page: "Resources",  url: "faq.html" },
+  { title: "Awards & Honors",               page: "Resources",  url: "awardsandhonors.html" },
+  { title: "Gallery",                       page: "Resources",  url: "gallery.html" },
+  { title: "Sponsors",                      page: "Resources",  url: "sponsors.html" },
+  { title: "Contact Us",                    page: "Footer",     url: "#contact" }
+];
+
+function initSiteSearch(inputEl, resultsEl, countEl) {
+  if (!inputEl || !resultsEl) return;
+
+  function matchesQuery(text, query) {
+    var lowerText = text.toLowerCase();
+
+    // Whole-phrase match: typing "our team" matches "Our Team" directly
+    if (lowerText.indexOf(query) === 0) {
+      return true;
+    }
+
+    // Per-word match: typing "a" matches any title with a word
+    // starting with "a" (e.g. "About Us", "Awards & Honors")
+    var words = lowerText.split(/\s+/);
+    for (var i = 0; i < words.length; i++) {
+      if (words[i].indexOf(query) === 0) {
+        return true;
+      }
+    }
+    return false;
+  }
+
+  function runSearch() {
+    var query = inputEl.value.trim().toLowerCase();
+
+    if (query.length < 1) {
+      resultsEl.classList.remove('open');
+      resultsEl.innerHTML = '';
+      if (countEl) countEl.textContent = '';
+      return;
+    }
+
+    var matches = siteIndex.filter(function (item) {
+      return matchesQuery(item.title, query) || matchesQuery(item.page, query);
+    });
+
+    if (countEl) {
+      countEl.textContent = matches.length ? matches.length + ' result' + (matches.length === 1 ? '' : 's') : '';
+    }
+
+    if (matches.length === 0) {
+      resultsEl.innerHTML = '<div class="search-no-results">No results found.</div>';
+      resultsEl.classList.add('open');
+      return;
+    }
+
+    resultsEl.innerHTML = matches.map(function (item) {
+      return '<a class="search-result-item" href="' + item.url + '">' +
+               '<div class="search-result-title">' + item.title + '</div>' +
+               '<div class="search-result-page">' + item.page + '</div>' +
+             '</a>';
+    }).join('');
+
+    resultsEl.classList.add('open');
+  }
+
+  inputEl.addEventListener('input', runSearch);
+
+  inputEl.addEventListener('focus', function () {
+    if (inputEl.value.trim().length > 0) resultsEl.classList.add('open');
+  });
+
+  // Pressing Enter goes straight to the first matching result.
+  inputEl.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      var firstResult = resultsEl.querySelector('.search-result-item');
+      if (firstResult) {
+        window.location.href = firstResult.getAttribute('href');
+      }
+    }
+  });
+
+  document.addEventListener('click', function (e) {
+    if (!inputEl.contains(e.target) && !resultsEl.contains(e.target)) {
+      resultsEl.classList.remove('open');
+    }
+  });
+}
+
+// Desktop search box
+initSiteSearch(
+  document.querySelector('#search-form-desktop .page-search-input'),
+  document.querySelector('#search-results'),
+  document.querySelector('#search-form-desktop .search-count')
+);
+
+// Mobile search box
+initSiteSearch(
+  document.querySelector('.mobile-search-input'),
+  document.querySelector('#mobile-search-results'),
+  null
+);
+</script>
+
+</body>
+</html>
